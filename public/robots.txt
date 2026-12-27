@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://nexusplayy.vercel.app/sitemap.xml
-
