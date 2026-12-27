@@ -1,0 +1,16 @@
+{
+  "name": "NexusPlay – Online Gaming Portal",
+  "short_name": "NexusPlay",
+  "description": "Play free instant HTML5 browser games and publish your own creations on NexusPlay.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0D10",
+  "theme_color": "#0B0D10",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
