@@ -1,10 +1,10 @@
 import { AppView, FilterCategory, GameItem } from '../types';
 
-const DEFAULT_TITLE = 'NexusPlay – Play Free Online HTML5 Games | Unblocked Arcade';
+const DEFAULT_TITLE = 'Nova – Play Free Online HTML5 Games | Unblocked Arcade';
 const DEFAULT_DESC =
-  'Play 12+ free online HTML5 games instantly with no downloads on NexusPlay. Space shooter, highway drift racing, snake, 2048, minesweeper, 3D runner & more.';
+  'Play 12+ free online HTML5 games instantly with no downloads on Nova. Space shooter, highway drift racing, snake, 2048, minesweeper, 3D runner & more.';
 const DEFAULT_KEYWORDS =
-  'free online games, unblocked games, HTML5 browser games, no download games, play snake online, 2048 game online, space shooter browser game, drift car racing game, minesweeper online, brick breaker arcade, indie game portal, publish HTML5 game, NexusPlay';
+  'free online games, unblocked games, HTML5 browser games, no download games, play snake online, 2048 game online, space shooter browser game, drift car racing game, minesweeper online, brick breaker arcade, indie game portal, publish HTML5 game, Nova';
 
 function upsertMeta(attr: 'name' | 'property', key: string, content: string) {
   let el = document.querySelector(`meta[${attr}="${key}"]`);
@@ -51,7 +51,7 @@ export function applyRouteSeo(
   const baseUrl = window.location.origin + window.location.pathname;
 
   if (view === 'player' && activeGame) {
-    const title = `${activeGame.title} – Play Free ${activeGame.category} Game Online | NexusPlay`;
+    const title = `${activeGame.title} – Play Free ${activeGame.category} Game Online | Nova`;
     const desc = `${activeGame.description.slice(0, 148)}${activeGame.description.length > 148 ? '…' : ''}`;
     const keywords = [
       activeGame.title,
@@ -59,7 +59,7 @@ export function applyRouteSeo(
       `free ${activeGame.category.toLowerCase()} game`,
       'unblocked HTML5 game',
       ...activeGame.tags,
-      'NexusPlay',
+      'Nova',
     ].join(', ');
     const canonical = `${baseUrl}?game=${encodeURIComponent(activeGame.id)}`;
 
@@ -104,8 +104,8 @@ export function applyRouteSeo(
   }
 
   if (view === 'dashboard') {
-    const title = 'Developer Dashboard – Upload & Publish HTML5 Games | NexusPlay';
-    const desc = 'Upload single-file HTML5 games or HTTPS embeds, test live in a sandboxed viewport, and track plays, likes, and player ratings on NexusPlay.';
+    const title = 'Developer Dashboard – Upload & Publish HTML5 Games | Nova';
+    const desc = 'Upload single-file HTML5 games or HTTPS embeds, test live in a sandboxed viewport, and track plays, likes, and player ratings on Nova.';
     const canonical = `${baseUrl}?view=dashboard`;
     document.title = title;
     upsertMeta('name', 'description', desc);
@@ -122,10 +122,10 @@ export function applyRouteSeo(
 
   if (searchQuery.trim()) {
     const q = searchQuery.trim();
-    const title = `${q} Games – Free Online Search | NexusPlay`;
+    const title = `${q} Games – Free Online Search | Nova`;
     document.title = title;
-    upsertMeta('name', 'description', `Play free online HTML5 games matching ${q} directly in your browser on NexusPlay with zero downloads.`);
-    upsertMeta('name', 'keywords', `${q} games, free ${q} online, HTML5 ${q}, NexusPlay`);
+    upsertMeta('name', 'description', `Play free online HTML5 games matching ${q} directly in your browser on Nova with zero downloads.`);
+    upsertMeta('name', 'keywords', `${q} games, free ${q} online, HTML5 ${q}, Nova`);
     upsertCanonical(baseUrl);
     setDynamicJsonLd(null);
     return;
@@ -133,8 +133,8 @@ export function applyRouteSeo(
 
   if (selectedCategory !== 'All') {
     const cat = selectedCategory;
-    const title = `Free ${cat} Games Online – Instant HTML5 Play | NexusPlay`;
-    const desc = `Discover free online ${cat.toLowerCase()} browser games on NexusPlay. Play fast HTML5 titles with zero downloads on desktop, Chromebook, and mobile.`;
+    const title = `Free ${cat} Games Online – Instant HTML5 Play | Nova`;
+    const desc = `Discover free online ${cat.toLowerCase()} browser games on Nova. Play fast HTML5 titles with zero downloads on desktop, Chromebook, and mobile.`;
     document.title = title;
     upsertMeta('name', 'description', desc);
     upsertMeta('name', 'keywords', `free ${cat.toLowerCase()} games, online ${cat.toLowerCase()} browser games, unblocked ${cat.toLowerCase()} games, HTML5 ${cat.toLowerCase()}`);

@@ -54,11 +54,11 @@ const GENRE_GUIDES: {
 
 const FAQS = [
   {
-    q: 'Are all games on NexusPlay free to play without downloads?',
+    q: 'Are all games on Nova free to play without downloads?',
     a: 'Yes. Every built-in game launches directly inside your browser in seconds with no installers, plugins, account sign-ups, or fees required.',
   },
   {
-    q: 'Can I play NexusPlay games on mobile phones, tablets, and Chromebooks?',
+    q: 'Can I play Nova games on mobile phones, tablets, and Chromebooks?',
     a: 'Yes. Our lightweight HTML5 Canvas and React games adapt smoothly to desktop screens, Chromebooks, Android phones, and iOS tablets with touch controls where needed.',
   },
   {
@@ -89,7 +89,7 @@ export function SeoContentHub({
 
   return (
     <section
-      aria-label="About NexusPlay Free Online Arcade"
+      aria-label="About Nova Free Online Arcade"
       className="mt-14 pt-12 border-t border-[#232933] space-y-14"
     >
       {/* Editorial Intro */}
@@ -99,7 +99,7 @@ export function SeoContentHub({
             Play Free Unblocked HTML5 Games — Built for Instant Speed
           </h1>
           <p className="text-sm sm:text-base leading-relaxed text-[#9CA3AF] max-w-2xl">
-            NexusPlay brings together twelve handcrafted browser games spanning space shooters, highway drift racing, modern snake, brick breakers, 3D perspective runners, logic puzzles, and local two-player duels. No heavy downloads, no sign-up walls, and crisp dark-mode contrast tuned for long play sessions on desktop, Chromebook, or mobile.
+            Nova brings together twelve handcrafted browser games spanning space shooters, highway drift racing, modern snake, brick breakers, 3D perspective runners, logic puzzles, and local two-player duels. No heavy downloads, no sign-up walls, and crisp dark-mode contrast tuned for long play sessions on desktop, Chromebook, or mobile.
           </p>
         </div>
 
@@ -149,7 +149,7 @@ export function SeoContentHub({
       {/* Crawlable Full Game Directory */}
       <div className="space-y-4">
         <h2 className="font-display text-lg sm:text-xl font-bold text-[#F9FAFB]">
-          Complete NexusPlay Game Directory
+          Complete Nova Game Directory
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-3">
           {games.map((g) => (

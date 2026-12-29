@@ -138,7 +138,7 @@ export default function App() {
       setSelectedCategory('All');
       setSearchQuery('');
       setView('home');
-      showToast(`Published "${created.title}" live to NexusPlay`);
+      showToast(`Published "${created.title}" live to Nova`);
     }
     setEditingGame(null);
   };
@@ -312,7 +312,7 @@ export default function App() {
       {/* Quiet Footer */}
       <footer className="hidden md:block mt-12">
         <div className="max-w-[1440px] mx-auto px-6 py-5 flex items-center justify-between text-xs text-[#6B7280]">
-          <span>© 2026 NexusPlay · Instant browser arcade</span>
+          <span>© 2026 Nova · Instant browser arcade</span>
           <div className="flex items-center gap-6">
             <button onClick={() => handleNavigate('home')} className="hover:text-[#F9FAFB] cursor-pointer">
               Discover

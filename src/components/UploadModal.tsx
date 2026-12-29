@@ -194,7 +194,7 @@ export function UploadModal({ open, editingGame, onClose, onSubmit }: UploadModa
               {editingGame ? 'Edit Published Game' : 'Publish a Game'}
             </h2>
             <p className="text-xs text-[#9CA3AF] mt-0.5">
-              Publish instantly to the NexusPlay catalog — saved locally in your browser.
+              Publish instantly to the Nova catalog — saved locally in your browser.
             </p>
           </div>
           <button

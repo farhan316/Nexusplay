@@ -9,7 +9,7 @@ interface NavbarProps {
   onOpenUpload: () => void;
 }
 
-export function NexusLogo() {
+export function NovaLogo() {
   return (
     <svg
       width="28"
@@ -40,11 +40,11 @@ export function Navbar({
         <button
           onClick={() => onNavigate('home')}
           className="flex items-center gap-2.5 cursor-pointer shrink-0 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A3E635] rounded-lg"
-          aria-label="NexusPlay Home"
+          aria-label="Nova Home"
         >
-          <NexusLogo />
+          <NovaLogo />
           <span className="font-display font-extrabold tracking-tight text-lg text-[#F9FAFB]">
-            NEXUS<span className="text-[#A3E635]">PLAY</span>
+            NO<span className="text-[#A3E635]">VA</span>
           </span>
         </button>
 

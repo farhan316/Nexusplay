@@ -48,7 +48,7 @@ export function DeveloperDashboard({
             Developer Dashboard
           </h1>
           <p className="text-sm text-[#9CA3AF] mt-1">
-            Track plays, likes, and ratings across your published games and the live NexusPlay catalog.
+            Track plays, likes, and ratings across your published games and the live Nova catalog.
           </p>
         </div>
         <button

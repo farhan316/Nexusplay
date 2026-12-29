@@ -1,6 +1,6 @@
 {
-  "name": "NexusPlay",
-  "description": "High-contrast obsidian online gaming portal and developer publishing platform featuring instant-play HTML5 games, live ratings, and sandboxed game hosting.",
+  "name": "Nova",
+  "description": "High-contrast obsidian online gaming portal and developer publishing platform featuring instant-play HTML5 games, live ratings, and sandboxed game hosting on Nova.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

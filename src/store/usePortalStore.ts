@@ -2,13 +2,26 @@ import { useCallback, useEffect, useState } from 'react';
 import { GameComment, GameItem } from '../types';
 import { SEED_GAMES } from '../data/seedGames';
 
-const STORAGE_GAMES_KEY = 'nexusplay_games_v1';
-const STORAGE_LIKES_KEY = 'nexusplay_liked_ids_v1';
-const STORAGE_PLAYED_KEY = 'nexusplay_played_ids_v1';
+const STORAGE_GAMES_KEY = 'nova_games_v1';
+const STORAGE_LIKES_KEY = 'nova_liked_ids_v1';
+const STORAGE_PLAYED_KEY = 'nova_played_ids_v1';
+
+const LEGACY_KEYS: Record<string, string> = {
+  [STORAGE_GAMES_KEY]: 'nexusplay_games_v1',
+  [STORAGE_LIKES_KEY]: 'nexusplay_liked_ids_v1',
+  [STORAGE_PLAYED_KEY]: 'nexusplay_played_ids_v1',
+};
+
+function readWithLegacyFallback(key: string): string | null {
+  const current = localStorage.getItem(key);
+  if (current) return current;
+  const legacyKey = LEGACY_KEYS[key];
+  return legacyKey ? localStorage.getItem(legacyKey) : null;
+}
 
 function loadInitialGames(): GameItem[] {
   try {
-    const raw = localStorage.getItem(STORAGE_GAMES_KEY);
+    const raw = readWithLegacyFallback(STORAGE_GAMES_KEY);
     if (!raw) return SEED_GAMES;
     const parsed = JSON.parse(raw) as GameItem[];
     if (!Array.isArray(parsed) || parsed.length === 0) return SEED_GAMES;
@@ -35,7 +48,7 @@ function loadInitialGames(): GameItem[] {
 
 function loadInitialIdList(key: string): string[] {
   try {
-    const raw = localStorage.getItem(key);
+    const raw = readWithLegacyFallback(key);
     if (!raw) return [];
     const parsed = JSON.parse(raw);
     return Array.isArray(parsed) ? parsed : [];

@@ -8,6 +8,7 @@ import {
   X,
 } from 'lucide-react';
 import { AppView, FilterCategory } from '../types';
+import { NovaLogo } from './Navbar';
 
 interface FloatingDockProps {
   view: AppView;
@@ -50,18 +51,19 @@ export function FloatingDock({
     <header className="sticky top-0 z-40 w-full flex flex-col items-center px-3 pt-0 pointer-events-none">
       {/* Centered Floating Poki-Style Dock */}
       <div className="pointer-events-auto flex items-center bg-[#F9FAFB] text-[#0B0D10] rounded-b-2xl shadow-[0_12px_32px_rgba(0,0,0,0.48)] border border-t-0 border-[#E5E7EB] h-14 px-2 sm:px-3 gap-0.5 sm:gap-1">
-        {/* Brand Wordmark */}
+        {/* Brand Logo & Wordmark */}
         <button
           onClick={() => {
             onSelectCategory('All');
             onSearchChange('');
             onNavigate('home');
           }}
-          aria-label="NexusPlay Home"
-          className="flex items-center gap-1.5 px-2.5 sm:px-3.5 h-10 rounded-xl hover:bg-[#F3F4F6] transition-colors cursor-pointer shrink-0 whitespace-nowrap"
+          aria-label="Nova Home"
+          className="flex items-center gap-2 px-2 sm:px-3 h-10 rounded-xl hover:bg-[#F3F4F6] transition-colors cursor-pointer shrink-0 whitespace-nowrap"
         >
-          <span className="font-display font-extrabold tracking-tight text-lg sm:text-xl leading-none text-[#0B0D10]">
-            ne<span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-[#A3E635] text-[#0B0D10] text-xs font-black mx-0.5 align-middle">x</span>us
+          <NovaLogo />
+          <span className="font-display font-extrabold tracking-tight text-base sm:text-lg leading-none text-[#0B0D10] hidden min-[380px]:inline">
+            NO<span className="text-[#4D7C0F]">VA</span>
           </span>
         </button>
 

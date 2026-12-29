@@ -1,12 +1,23 @@
 {
-  "name": "NexusPlay – Online Gaming Portal",
-  "short_name": "NexusPlay",
-  "description": "Play free instant HTML5 browser games and publish your own creations on NexusPlay.",
+  "name": "Nova – Online Gaming Portal",
+  "short_name": "Nova",
+  "description": "Play free instant HTML5 browser games and publish your own creations on Nova.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0B0D10",
   "theme_color": "#0B0D10",
   "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
     {
       "src": "/favicon.svg",
       "sizes": "any",
