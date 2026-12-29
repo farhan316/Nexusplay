@@ -1,10 +1,10 @@
 import { AppView, FilterCategory, GameItem } from '../types';
 
-const DEFAULT_TITLE = 'NexusPlay – Play Free Unblocked HTML5 Games Online';
+const DEFAULT_TITLE = 'NexusPlay – Play Free Online HTML5 Games | Unblocked Arcade';
 const DEFAULT_DESC =
-  'Play fast, free HTML5 browser games instantly with zero downloads on NexusPlay. Enjoy space shooters, drift racing, 2048, snake, 3D runners, and publish your own games.';
+  'Play 12+ free online HTML5 games instantly with no downloads on NexusPlay. Space shooter, highway drift racing, snake, 2048, minesweeper, 3D runner & more.';
 const DEFAULT_KEYWORDS =
-  'free online games, play HTML5 games online, unblocked browser games, instant play arcade, no download games, indie game publishing platform, NexusPlay';
+  'free online games, unblocked games, HTML5 browser games, no download games, play snake online, 2048 game online, space shooter browser game, drift car racing game, minesweeper online, brick breaker arcade, indie game portal, publish HTML5 game, NexusPlay';
 
 function upsertMeta(attr: 'name' | 'property', key: string, content: string) {
   let el = document.querySelector(`meta[${attr}="${key}"]`);
